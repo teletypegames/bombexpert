@@ -39,6 +39,21 @@ Other targets: `make run`, `make lint` (luacheck, errors mapped back to the `inc
 
 The game follows the module layout of [Definitely not an Impostor](https://git.teletypegames.org/games/impostor): `inc/<layer>/<layer>.<name>.lua` files, concatenated in the order of `bombexpert.inc`. See `CLAUDE.md` for the architecture.
 
+## Graphics
+
+The sprites and tiles are indexed `.aseprite` files in `assets_src/`, made from the cart and edited in the
+WarpEngine Toolbox's Paint (or Aseprite/LibreSprite). Each file knows its cart
+(`inc/meta/meta.assets.lua`) and its first tile; *WarpEngine: Export Sprite* (or *Export All
+Sprites*) writes its tiles back into the cart's section, and Paint warns first if those tiles
+were changed in TIC-80 since the last export. The frames of a sprite lie side by side in the
+bank (`spr(id + frame * width_in_tiles, …)`).
+
+- `player_blue`, `player_red`, `bomb`, `breakable_wall`, `solid_wall`: the 8×8 sprites 256–260
+  (`Config.sprites`)
+- `block_a`, `block_b`: the two 16×16 tiles of `TILES` (1–2/17–18 and 3–4/19–20), not drawn by
+  the game at the moment
+- The files use the cart's own palette (`PALETTE`), not Sweetie 16.
+
 ## Credits
 
 - **Author**: Zsolt Tasnadi
