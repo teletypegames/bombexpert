@@ -1,0 +1,10 @@
+{
+  "colors": {
+    "c64": {}
+  },
+  "exports": {
+    "screen.aseprite": {
+      "path": "assets/screen.png"
+    }
+  }
+}
