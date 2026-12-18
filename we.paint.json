@@ -5,6 +5,27 @@
   "exports": {
     "screen.aseprite": {
       "path": "assets/screen.png"
+    },
+    "assets_src/block_a.aseprite": {
+      "path": "inc/meta/meta.assets.lua"
+    },
+    "assets_src/block_b.aseprite": {
+      "path": "inc/meta/meta.assets.lua"
+    },
+    "assets_src/bomb.aseprite": {
+      "path": "inc/meta/meta.assets.lua"
+    },
+    "assets_src/breakable_wall.aseprite": {
+      "path": "inc/meta/meta.assets.lua"
+    },
+    "assets_src/player_blue.aseprite": {
+      "path": "inc/meta/meta.assets.lua"
+    },
+    "assets_src/player_red.aseprite": {
+      "path": "inc/meta/meta.assets.lua"
+    },
+    "assets_src/solid_wall.aseprite": {
+      "path": "inc/meta/meta.assets.lua"
     }
   }
 }
